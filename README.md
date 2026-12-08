@@ -31,10 +31,10 @@ python --version
 
 2. Clone the repository
 Open a terminal (or command prompt) and run:
-git clone https://github.com/GrandhiA/Aditya-Grandhi-JEI.git
+git clone https://github.com/GrandhiA/Aditya-Grandhi-NHSJS.git
 
    Navigate into the project directory:
-cd Aditya-Grandhi-JEI
+cd Aditya-Grandhi-NHSJS
 
 3. Create a virtual environment
 It is recommended to use a virtual environment to keep project dependencies separate from other Python projects.
